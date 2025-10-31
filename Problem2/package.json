@@ -1,0 +1,17 @@
+{
+  "name": "problem2",
+  "version": "1.0.0",
+  "description": "Problem Assesment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "JavaScript"
+  ],
+  "author": "Raushan Raj",
+  "license": "ISC",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
